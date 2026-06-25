@@ -1,0 +1,446 @@
+{
+    "generated_at": "2026-06-24 10:56:48",
+    "total_themes": 10,
+    "total_posts": 1000,
+    "themes": [
+        {
+            "theme": "Travel & Tourism",
+            "sentiment": "Positive",
+            "recommendations": [
+                "Improve tourism information",
+                "Provide safe travel guides",
+                "Recommend popular destinations"
+            ],
+            "pain_points": [
+                "Safety concerns",
+                "Finding trusted guides",
+                "Lack of travel information"
+            ],
+            "business_opportunities": [
+                "Women-only travel packages",
+                "AI itinerary planner",
+                "Verified trekking guide platform"
+            ],
+            "trend_score": "High",
+            "startup_ideas": [
+                {
+                    "name": "Women-only Trek Platform",
+                    "problem": "Solo travelers struggle to find trusted groups.",
+                    "solution": "Verified women-only trekking and travel platform.",
+                    "users": "Women travelers",
+                    "revenue": "Booking commissions",
+                    "potential": "High"
+                },
+                {
+                    "name": "AI Itinerary Planner",
+                    "problem": "Trip planning is time-consuming.",
+                    "solution": "AI-generated personalized travel plans.",
+                    "users": "Tourists",
+                    "revenue": "Subscriptions",
+                    "potential": "High"
+                }
+            ],
+            "summary": "This theme contains 136 related discussions.",
+            "topics": [
+                "Solo Trek in Dehradun, Uttarakhand",
+                "Should This be Applicable in Dehradun ?",
+                "Why property prices/rentals are too high here?"
+            ],
+            "post_count": 136,
+            "top_posts": [
+                "Solo Trek in Dehradun, Uttarakhand",
+                "Should This be Applicable in Dehradun ?",
+                "Why property prices/rentals are too high here?",
+                "Question",
+                "Looking for an Airbnb"
+            ],
+            "rank": 1,
+            "generated_at": "2026-06-24 10:56:48"
+        },
+        {
+            "theme": "General Discussion",
+            "sentiment": "Positive",
+            "recommendations": [
+                "Monitor discussions",
+                "Encourage engagement",
+                "Track future trends"
+            ],
+            "pain_points": [],
+            "business_opportunities": [],
+            "trend_score": "High",
+            "startup_ideas": [],
+            "summary": "This theme contains 132 related discussions.",
+            "topics": [
+                "A shot I clicked in Uttarakhand that kinda resembles our national flag 🇮🇳",
+                "This is why Uttarakhand is better than HP!",
+                "This is not Switzerland It's Uttarakhand !"
+            ],
+            "post_count": 132,
+            "top_posts": [
+                "A shot I clicked in Uttarakhand that kinda resembles our national flag 🇮🇳",
+                "This is why Uttarakhand is better than HP!",
+                "This is not Switzerland It's Uttarakhand !",
+                "What a beautiful snake [Uttarakhand, India]",
+                "Monal - State Bird of Uttarakhand"
+            ],
+            "rank": 2,
+            "generated_at": "2026-06-24 10:56:48"
+        },
+        {
+            "theme": "Property & Housing",
+            "sentiment": "Positive",
+            "recommendations": [
+                "Provide legal verification services",
+                "Create property authenticity tools",
+                "Educate buyers about fraud risks"
+            ],
+            "pain_points": [
+                "Property fraud",
+                "High rental prices",
+                "Land verification issues"
+            ],
+            "business_opportunities": [
+                "Property verification platform",
+                "Rental price analytics",
+                "Legal documentation service"
+            ],
+            "trend_score": "High",
+            "startup_ideas": [
+                {
+                    "name": "Property Verification Platform",
+                    "problem": "Property fraud is common.",
+                    "solution": "Online land and document verification.",
+                    "users": "Home buyers",
+                    "revenue": "Verification fees",
+                    "potential": "High"
+                }
+            ],
+            "summary": "This theme contains 119 related discussions.",
+            "topics": [
+                "[Uttarakhand, India] The guy in the video says it's a Russell's Viper, is it true ?",
+                "Same Same but Different Different",
+                "Saw these beauties somewhere in Uttarakhand."
+            ],
+            "post_count": 119,
+            "top_posts": [
+                "[Uttarakhand, India] The guy in the video says it's a Russell's Viper, is it true ?",
+                "Same Same but Different Different",
+                "Saw these beauties somewhere in Uttarakhand.",
+                "Karandeep Singh Rana, a 22-year-old merchant navy cadet from Uttarakhand, went missing near Sri Lanka while on a tanker from Iraq to China. Despite massive search operations, only a shoe and his camera were found.",
+                "Brought the beauty home"
+            ],
+            "rank": 3,
+            "generated_at": "2026-06-24 10:56:48"
+        },
+        {
+            "theme": "General Discussion",
+            "sentiment": "Positive",
+            "recommendations": [
+                "Monitor discussions",
+                "Encourage engagement",
+                "Track future trends"
+            ],
+            "pain_points": [],
+            "business_opportunities": [],
+            "trend_score": "High",
+            "startup_ideas": [],
+            "summary": "This theme contains 114 related discussions.",
+            "topics": [
+                "Uttarakhand becomes the 1st state to abolish Madarsa Board",
+                "Uttarakhand Becomes First State To Ban Madrasa Board: All Institutions Must Be Affiliated To Govt"
+            ],
+            "post_count": 114,
+            "top_posts": [
+                "Uttarakhand becomes the 1st state to abolish Madarsa Board",
+                "Uttarakhand Becomes First State To Ban Madrasa Board: All Institutions Must Be Affiliated To Govt",
+                "Dehatification of Uttarakhand",
+                "What's choking Uttarakhand ?",
+                "Can Dehradun which is capital of Uttarakhand ever have a CM who does not belongs to hills?"
+            ],
+            "rank": 4,
+            "generated_at": "2026-06-24 10:56:48"
+        },
+        {
+            "theme": "Travel & Tourism",
+            "sentiment": "Negative",
+            "recommendations": [
+                "Improve tourism information",
+                "Provide safe travel guides",
+                "Recommend popular destinations"
+            ],
+            "pain_points": [
+                "Safety concerns",
+                "Finding trusted guides",
+                "Lack of travel information"
+            ],
+            "business_opportunities": [
+                "Women-only travel packages",
+                "AI itinerary planner",
+                "Verified trekking guide platform"
+            ],
+            "trend_score": "Medium",
+            "startup_ideas": [
+                {
+                    "name": "Women-only Trek Platform",
+                    "problem": "Solo travelers struggle to find trusted groups.",
+                    "solution": "Verified women-only trekking and travel platform.",
+                    "users": "Women travelers",
+                    "revenue": "Booking commissions",
+                    "potential": "High"
+                },
+                {
+                    "name": "AI Itinerary Planner",
+                    "problem": "Trip planning is time-consuming.",
+                    "solution": "AI-generated personalized travel plans.",
+                    "users": "Tourists",
+                    "revenue": "Subscriptions",
+                    "potential": "High"
+                }
+            ],
+            "summary": "This theme contains 111 related discussions.",
+            "topics": [
+                "Potential Criminal, Rapist or whatever you call them but this is the effect of demographic change in our Uttrakhand.",
+                "I'm not able to digest this?",
+                "“If men can bathe in underwear…” Woman taking a dip in the Ganga in a bikini sets off cultural debate."
+            ],
+            "post_count": 111,
+            "top_posts": [
+                "Potential Criminal, Rapist or whatever you call them but this is the effect of demographic change in our Uttrakhand.",
+                "I'm not able to digest this?",
+                "“If men can bathe in underwear…” Woman taking a dip in the Ganga in a bikini sets off cultural debate.",
+                "Chhat Pooja in uttarakhand in 2001 almost 20 years back",
+                "Something to be proud of - TN ranks #1 in civic behavior"
+            ],
+            "rank": 5,
+            "generated_at": "2026-06-24 10:56:48"
+        },
+        {
+            "theme": "Property & Housing",
+            "sentiment": "Positive",
+            "recommendations": [
+                "Provide legal verification services",
+                "Create property authenticity tools",
+                "Educate buyers about fraud risks"
+            ],
+            "pain_points": [
+                "Property fraud",
+                "High rental prices",
+                "Land verification issues"
+            ],
+            "business_opportunities": [
+                "Property verification platform",
+                "Rental price analytics",
+                "Legal documentation service"
+            ],
+            "trend_score": "High",
+            "startup_ideas": [
+                {
+                    "name": "Property Verification Platform",
+                    "problem": "Property fraud is common.",
+                    "solution": "Online land and document verification.",
+                    "users": "Home buyers",
+                    "revenue": "Verification fees",
+                    "potential": "High"
+                }
+            ],
+            "summary": "This theme contains 105 related discussions.",
+            "topics": [
+                "Why I Always Choose Uttarakhand Over Himachal Pradesh",
+                "Why do people living in Uttarakhand and Himachal think of themselves as different than the ones living in plains?"
+            ],
+            "post_count": 105,
+            "top_posts": [
+                "Why I Always Choose Uttarakhand Over Himachal Pradesh",
+                "Why do people living in Uttarakhand and Himachal think of themselves as different than the ones living in plains?",
+                "Why are we still doing the same unprofitable farming in Uttarakhand villages — what better options can we move towards?",
+                "Northeast and Uttarakhand",
+                "Punjab and Haryana, with over 80% of their land in agriculture, produce a significant part of India's wheat and rice. Hill states like Himachal and Uttarakhand push high-value crops and horticulture, while the North-East, mostly forested, leans on niche crops and agro-forestry."
+            ],
+            "rank": 6,
+            "generated_at": "2026-06-24 10:56:48"
+        },
+        {
+            "theme": "Travel & Tourism",
+            "sentiment": "Positive",
+            "recommendations": [
+                "Improve tourism information",
+                "Provide safe travel guides",
+                "Recommend popular destinations"
+            ],
+            "pain_points": [
+                "Safety concerns",
+                "Finding trusted guides",
+                "Lack of travel information"
+            ],
+            "business_opportunities": [
+                "Women-only travel packages",
+                "AI itinerary planner",
+                "Verified trekking guide platform"
+            ],
+            "trend_score": "High",
+            "startup_ideas": [
+                {
+                    "name": "Women-only Trek Platform",
+                    "problem": "Solo travelers struggle to find trusted groups.",
+                    "solution": "Verified women-only trekking and travel platform.",
+                    "users": "Women travelers",
+                    "revenue": "Booking commissions",
+                    "potential": "High"
+                },
+                {
+                    "name": "AI Itinerary Planner",
+                    "problem": "Trip planning is time-consuming.",
+                    "solution": "AI-generated personalized travel plans.",
+                    "users": "Tourists",
+                    "revenue": "Subscriptions",
+                    "potential": "High"
+                }
+            ],
+            "summary": "This theme contains 103 related discussions.",
+            "topics": [
+                "21F here, Any genuine safe group trip company from Ahmedabad? looking to go to Himachal or Uttarakhand with a travel group",
+                "21F, Solo birthday trip, choosing between Uttarakhand & Himachal, need advice 🌄",
+                "is uttarakhand safe for solo female travelers?"
+            ],
+            "post_count": 103,
+            "top_posts": [
+                "21F here, Any genuine safe group trip company from Ahmedabad? looking to go to Himachal or Uttarakhand with a travel group",
+                "21F, Solo birthday trip, choosing between Uttarakhand & Himachal, need advice 🌄",
+                "is uttarakhand safe for solo female travelers?",
+                "Looking for suggestions for Uttarakhand travel",
+                "Best treks in Uttarakhand in November?"
+            ],
+            "rank": 7,
+            "generated_at": "2026-06-24 10:56:48"
+        },
+        {
+            "theme": "Travel & Tourism",
+            "sentiment": "Positive",
+            "recommendations": [
+                "Improve tourism information",
+                "Provide safe travel guides",
+                "Recommend popular destinations"
+            ],
+            "pain_points": [
+                "Safety concerns",
+                "Finding trusted guides",
+                "Lack of travel information"
+            ],
+            "business_opportunities": [
+                "Women-only travel packages",
+                "AI itinerary planner",
+                "Verified trekking guide platform"
+            ],
+            "trend_score": "Medium",
+            "startup_ideas": [
+                {
+                    "name": "Women-only Trek Platform",
+                    "problem": "Solo travelers struggle to find trusted groups.",
+                    "solution": "Verified women-only trekking and travel platform.",
+                    "users": "Women travelers",
+                    "revenue": "Booking commissions",
+                    "potential": "High"
+                },
+                {
+                    "name": "AI Itinerary Planner",
+                    "problem": "Trip planning is time-consuming.",
+                    "solution": "AI-generated personalized travel plans.",
+                    "users": "Tourists",
+                    "revenue": "Subscriptions",
+                    "potential": "High"
+                }
+            ],
+            "summary": "This theme contains 83 related discussions.",
+            "topics": [
+                "RC transfer Process for RTO change in Uttarakhand.",
+                "Any way to ship my pc parts from Uttarakhand (India) to Kathmandu (Nepal)",
+                "SHOULD I LEAVE BHASKARACHARYA COLLEGE OF APPLIED SCIENCES DU FOR HNBGU CENTRAL UNI IN UTTRAKHAND??"
+            ],
+            "post_count": 83,
+            "top_posts": [
+                "RC transfer Process for RTO change in Uttarakhand.",
+                "Any way to ship my pc parts from Uttarakhand (India) to Kathmandu (Nepal)",
+                "SHOULD I LEAVE BHASKARACHARYA COLLEGE OF APPLIED SCIENCES DU FOR HNBGU CENTRAL UNI IN UTTRAKHAND??",
+                "We're hiring, Preferably People living in Dehradun/Uttrakhand",
+                "MD radiology college confusion between BJ Ahemdabad, SMS Jaipur, RML Lucknow , Seth GS mumbai"
+            ],
+            "rank": 8,
+            "generated_at": "2026-06-24 10:56:48"
+        },
+        {
+            "theme": "General Discussion",
+            "sentiment": "Positive",
+            "recommendations": [
+                "Monitor discussions",
+                "Encourage engagement",
+                "Track future trends"
+            ],
+            "pain_points": [],
+            "business_opportunities": [],
+            "trend_score": "Medium",
+            "startup_ideas": [],
+            "summary": "This theme contains 73 related discussions.",
+            "topics": [
+                "Love My Culture 🙇🏻‍♀️‼️",
+                "Hey maa maata ji. Ye khul kyu nahi raha 🥲 kisi ne uttarakhand se bhara tha",
+                "25 saal pure hone wale h Uttarakhand bne huve. Iske Itihas k baare me pado Dagadiyon!!"
+            ],
+            "post_count": 73,
+            "top_posts": [
+                "Love My Culture 🙇🏻‍♀️‼️",
+                "Hey maa maata ji. Ye khul kyu nahi raha 🥲 kisi ne uttarakhand se bhara tha",
+                "25 saal pure hone wale h Uttarakhand bne huve. Iske Itihas k baare me pado Dagadiyon!!",
+                "Anyone here from Uttarakhand?",
+                "Swarg dekhna hai toh Madhmaheshwar Aja Na"
+            ],
+            "rank": 9,
+            "generated_at": "2026-06-24 10:56:48"
+        },
+        {
+            "theme": "Property & Housing",
+            "sentiment": "Negative",
+            "recommendations": [
+                "Provide legal verification services",
+                "Create property authenticity tools",
+                "Educate buyers about fraud risks"
+            ],
+            "pain_points": [
+                "Property fraud",
+                "High rental prices",
+                "Land verification issues"
+            ],
+            "business_opportunities": [
+                "Property verification platform",
+                "Rental price analytics",
+                "Legal documentation service"
+            ],
+            "trend_score": "Low",
+            "startup_ideas": [
+                {
+                    "name": "Property Verification Platform",
+                    "problem": "Property fraud is common.",
+                    "solution": "Online land and document verification.",
+                    "users": "Home buyers",
+                    "revenue": "Verification fees",
+                    "potential": "High"
+                }
+            ],
+            "summary": "This theme contains 24 related discussions.",
+            "topics": [
+                "Securing Ancestral Property in Pauri Garhwal !!",
+                "Planning to move back to Pauri Garhwal — need advice on buying residential land",
+                "Seeking Advice on Land Verification Business Idea in Dehradun, UP – Worth Building?"
+            ],
+            "post_count": 24,
+            "top_posts": [
+                "Securing Ancestral Property in Pauri Garhwal !!",
+                "Planning to move back to Pauri Garhwal — need advice on buying residential land",
+                "Seeking Advice on Land Verification Business Idea in Dehradun, UP – Worth Building?",
+                "Seeking Advice on Property Verification Business Idea in Dehradun, UP – Worth Building?",
+                "Seeking advice on land verification business in up , Dehradun(India)- worth building?(I Will not promote)"
+            ],
+            "rank": 10,
+            "generated_at": "2026-06-24 10:56:48"
+        }
+    ]
+}
